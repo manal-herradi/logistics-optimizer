@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  osrm_ma:
+    image: osrm/osrm-backend
+    command: ["osrm-routed","--algorithm","mld","/data/morocco.osrm","--max-table-size","10000"]
+    ports: ["5000:5000"]
+    volumes: ["./osm/ma:/data"]
+
+  osrm_fr:
+    image: osrm/osrm-backend
+    # Use france.osrm if you preprocessed the whole country, or idf.osrm for the region
+    command: ["osrm-routed","--algorithm","mld","/data/fr.osrm","--max-table-size","10000"]
+    ports: ["5001:5000"]
+    volumes: ["./osm/fr:/data"]

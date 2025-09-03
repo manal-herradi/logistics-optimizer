@@ -1,0 +1,7 @@
+.venv_logistics/
+__pycache__/
+.env
+.osrm/
+osm/
+*.pyc
+data/

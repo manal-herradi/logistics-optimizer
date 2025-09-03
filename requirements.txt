@@ -1,0 +1,11 @@
+pulp
+pandas
+numpy
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+folium
+plotly
+pydantic
+pytest
